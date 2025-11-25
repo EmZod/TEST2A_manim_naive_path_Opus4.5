@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Manim temporary files
+media/Tex/
+media/texts/
+media/videos/*/partial_movie_files/
+
+# Keep only final videos
+!media/videos/ergodicity_masterpiece/
+!media/videos/ergodicity_masterpiece/*.mp4
+!media/videos/ergodicity_masterpiece/480p15/*.mp4
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Virtual environments
+venv/
+env/
+.env/
